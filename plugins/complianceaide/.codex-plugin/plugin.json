@@ -1,0 +1,49 @@
+{
+  "name": "complianceaide",
+  "version": "0.1.0",
+  "description": "ComplianceAide workflows for evidence-backed cybersecurity assessments, policy creation, Shared Evidence Sync, and compliance program maintenance through the ComplianceAide MCP service.",
+  "author": {
+    "name": "The ComplianceAide",
+    "url": "https://www.thecomplianceaide.com/"
+  },
+  "homepage": "https://www.thecomplianceaide.com/",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "grc",
+    "cybersecurity",
+    "assessments",
+    "policies",
+    "evidence",
+    "msp",
+    "mcp",
+    "shared-evidence-sync",
+    "cmmc",
+    "nist",
+    "hipaa",
+    "iso-27001"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ComplianceAide",
+    "shortDescription": "Run evidence-backed compliance work from Codex with ComplianceAide MCP",
+    "longDescription": "Use ComplianceAide from Codex to connect a licensed workspace, verify Shared Evidence Sync, import customer-owned evidence, run compliance assessments, fetch assessment results, create policies and reports, and return human-readable output references without exposing raw workspace tokens or cookies.",
+    "developerName": "The ComplianceAide",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.thecomplianceaide.com/",
+    "privacyPolicyURL": "https://blog.complianceaideai.com/trust-and-security-portal/",
+    "termsOfServiceURL": "https://www.thecomplianceaide.com/",
+    "defaultPrompt": "Connect to my ComplianceAide workspace, verify Shared Evidence Sync, run an evidence-backed assessment, fetch the result, and create any missing policy documents.",
+    "composerIcon": "./assets/complianceaide-small.svg",
+    "logo": "./assets/complianceaide-logo.svg",
+    "screenshots": [],
+    "brandColor": "#1F4ED8"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "complianceaide": {
+      "type": "http",
+      "url": "https://tca-msp-mcp-agent-2171.azurewebsites.net/mcp",
+      "note": "ComplianceAide production MCP service. Users connect through ComplianceAide's Connect AI Agent flow. Evidence-backed workflows require verified Shared Evidence Sync so assessments and generated outputs use customer-owned shared-folder context instead of browser-local state."
+    }
+  }
+}

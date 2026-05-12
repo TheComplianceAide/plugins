@@ -1,0 +1,6 @@
+interface:
+  display_name: "ComplianceAide"
+  short_description: "Run evidence-backed compliance assessments and policy work"
+  icon_small: "./assets/complianceaide-small.svg"
+  icon_large: "./assets/complianceaide-logo.svg"
+  default_prompt: "Use ComplianceAide to verify Shared Evidence Sync, run an evidence-backed assessment, fetch the completed report, and create any missing policies."

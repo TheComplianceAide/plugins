@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ComplianceAide logo">
+  <defs>
+    <linearGradient id="g" x1="86" y1="62" x2="426" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F8BFF"/>
+      <stop offset="1" stop-color="#173A9A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#F4F8FF"/>
+  <path d="M256 52 404 113v109c0 103-61 176-148 214-87-38-148-111-148-214V113L256 52Z" fill="url(#g)"/>
+  <path d="M256 93 366 139v84c0 74-39 129-110 163-71-34-110-89-110-163v-84l110-46Z" fill="#fff" opacity=".96"/>
+  <path d="m204 252 39 39 78-86" fill="none" stroke="#1F4ED8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="383" cy="126" r="31" fill="#1F4ED8"/>
+  <path d="M383 110v32M367 126h32" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+</svg>
